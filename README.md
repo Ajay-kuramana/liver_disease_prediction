@@ -51,3 +51,33 @@ Pickle – Model serialization and deployment
 🔹 Database
 
 SQLite
+
+📁 Project Structure :
+LIVER-DISEASE-PREDICTION-SYSTEM/
+│
+├── static/
+│   ├── styles.css
+│   └── New Text Document.txt
+│
+├── templates/
+│   ├── index.html
+│   └── New Text Document.txt
+│
+├── app.py
+├── data.py
+├── liver_disease_dataset.csv
+├── liver_model.pkl
+└── README.md
+
+🧠 Machine Learning Tools :
+Scikit-learn:
+Scikit-learn is the primary machine learning library used to build, train, and evaluate the liver disease prediction model using reliable classification algorithms.
+
+Pandas:
+Pandas is used to load the dataset, structure the data properly, and perform necessary preprocessing steps such as cleaning and feature selection before training the model.
+
+NumPy:
+NumPy is used for performing numerical computations and handling array-based data efficiently, supporting the mathematical operations required during model development.
+
+Pickle:
+Pickle is used to save the trained machine learning model as a .pkl file, enabling it to be easily loaded into the Flask application for real-time predictions without retraining.
