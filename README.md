@@ -24,7 +24,7 @@ The following technologies and tools were used to develop this project:
 
 Python – Core programming language used for development
 
-Django / Flask – Web framework used to build and manage the web application
+Flask – Web framework used to build and manage the web application
 
 Scikit-learn – Machine Learning library used for training and evaluating the prediction model
 
